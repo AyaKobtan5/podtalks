@@ -1,0 +1,38 @@
+.navbar {
+    background-color: #ffffff; /* Light background for navbar */
+    color: #333;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ccc;
+}
+
+.navbar .navbar-brand {
+    color: #333;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.navbar .navbar-brand:hover {
+    color: #0056b3;
+}
+
+.navbar .nav-link {
+    color: #333;
+    font-size: 1rem;
+    margin-right: 15px;
+    padding: 8px 12px;
+}
+
+.navbar .nav-link:hover {
+    background-color: #f8f9fa;
+}
+
+.navbar .btn-link.nav-link {
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+.navbar-toggler {
+    border: none;
+    background: none;
+}

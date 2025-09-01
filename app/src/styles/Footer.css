@@ -1,0 +1,20 @@
+footer {
+    background-color: #f8f9fa;
+    color: #6c757d;
+    padding: 10px 0;
+    text-align: center;
+    border-top: 1px solid #ccc; /* Adds a subtle border at the top */
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: #007bff;
+}
+
+footer a:hover {
+    color: #0056b3;
+}

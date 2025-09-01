@@ -1,0 +1,40 @@
+.episode-list-container {
+  padding: 20px;
+  background-color: #ffffff; /* Consistent white background */
+}
+
+.episode-header {
+  text-align: center;
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.episode-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  transition: transform 0.2s ease;
+}
+
+.episode-card:hover {
+  transform: translateY(-5px);
+}
+
+.episode-card h3 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #4a4a4a;
+  margin: 0;
+}
+
+.episode-card p {
+  font-size: 14px;
+  color: #6c757d;
+  margin: 5px 0 0;
+}
